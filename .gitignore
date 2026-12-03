@@ -1,0 +1,26 @@
+# Local / generated / unpublished material
+research/
+mockups/
+test-output/
+.tmp-chrome*/
+.chrome-cdp/
+*.log
+*.bak
+*.zip
+
+# Removed or legacy experiments
+app.js
+timeline-ui.js
+dbg.js
+update_docs.py
+AGENTS.md
+docs/科技系统-新会话交接.md
+docs/科技系统-新会话交接.md.20261116.bak
+docs/开发路线.md
+docs/需求梳理.md
+docs/参考项目与技术借鉴.md
+
+# Tooling / OS
+node_modules/
+.DS_Store
+Thumbs.db
