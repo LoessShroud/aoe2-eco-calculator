@@ -2,6 +2,8 @@
 
 一个离线、中文、单页的 AoE2 DE 开局经济规划工具。它把村民分配、建筑、科技、升时代和军事生产放在同一条时间轴上，实时算资源、人口和队列冲突。
 
+**在线试玩：<https://loessshroud.github.io/aoe2-eco-calculator/>**
+
 ![军事生产甘特](docs/screenshot.png)
 
 直接双击 **`AoE2-经济调配计算器.html`** 即可使用，不需要安装、服务器或网络。也可以用任意静态文件服务器打开 `index.html` 开发预览。
